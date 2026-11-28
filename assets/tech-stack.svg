@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" style="background:transparent" aria-label="Tech stack for GitHub user pangeran-droid">
+<title>Tech stack - @pangeran-droid</title>
+<desc>Primary programming languages across public repositories owned by @pangeran-droid, grouped by repository count.</desc>
+<style>
+          .eyebrow { fill: #7c3aed; }
+          .title, .language, .center-count { fill: #24292f; }
+          .subtitle, .legend-title, .repo-count, .center-label { fill: #57606a; }
+          .orbit { fill: none; stroke: #8b5cf6; stroke-opacity: .22; }
+          .divider { stroke: #8b5cf6; stroke-opacity: .22; }
+          .slice {
+            stroke: #ffffff;
+            stroke-width: 3;
+            stroke-linejoin: round;
+            opacity: 0;
+            animation: fade-in .65s ease-out both;
+          }
+          .center-ring { fill: none; stroke: #8b5cf6; stroke-opacity: .65; }
+          .bar-track { fill: #8b5cf6; opacity: .12; }
+          .eyebrow, .title, .subtitle, .orbit, .divider, .center-ring,
+          .center-count, .center-label, .legend-title {
+            opacity: 0;
+            animation: fade-up .55s ease-out both;
+          }
+          .legend-row {
+            opacity: 0;
+            animation: slide-in .5s ease-out both;
+          }
+          .bar-fill {
+            transform: scaleX(0);
+            transform-box: fill-box;
+            transform-origin: left center;
+            animation: grow-bar .8s cubic-bezier(.2, .8, .2, 1) both;
+          }
+          @keyframes fade-in { to { opacity: 1; } }
+          @keyframes fade-up {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+          }
+          @keyframes slide-in {
+            from { opacity: 0; transform: translateX(12px); }
+            to { opacity: 1; transform: translateX(0); }
+          }
+          @keyframes grow-bar { to { transform: scaleX(1); } }
+          @media (prefers-color-scheme: dark) {
+            .title, .language, .center-count { fill: #f0f6fc; }
+            .subtitle, .legend-title, .repo-count, .center-label { fill: #aab4c0; }
+            .slice { stroke: #0d1117; }
+          }
+          @media (prefers-reduced-motion: reduce) {
+            .slice, .eyebrow, .title, .subtitle, .orbit, .divider,
+            .center-ring, .center-count, .center-label, .legend-title,
+            .legend-row, .bar-fill {
+              animation: none !important;
+              opacity: 1 !important;
+              transform: none !important;
+            }
+          }
+        </style>
+<circle class="orbit" cx="225" cy="270" r="172" stroke-width="1" style="animation-delay:.1s"/>
+<circle class="orbit" cx="225" cy="270" r="180" stroke-width="1" stroke-dasharray="2 7" style="animation-delay:.18s"/>
+<text class="eyebrow" x="225" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" style="animation-delay:.08s">GITHUB PROFILE</text>
+<text class="title" x="225" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" style="animation-delay:.16s">Tech stack</text>
+<text class="subtitle" x="225" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" style="animation-delay:.24s">@pangeran-droid · 34 public repos</text>
+<line class="divider" x1="430" y1="126" x2="430" y2="455" style="animation-delay:.28s"/>
+<text class="legend-title" x="465" y="144" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" style="animation-delay:.32s">PRIMARY LANGUAGES</text>
+<path d="M 225.00 250.70 L 225.00 110.00 A 160.00 160.00 0 0 1 327.85 147.43 L 237.40 255.22 A 19.30 19.30 0 0 0 225.00 250.70 Z" fill="#a855f7" class="slice" style="animation-delay:0.28s"/>
+<path d="M 237.40 255.22 L 300.96 179.48 A 118.17 118.17 0 0 1 341.37 249.48 L 244.00 266.65 A 19.30 19.30 0 0 0 237.40 255.22 Z" fill="#06b6d4" class="slice" style="animation-delay:0.36s"/>
+<path d="M 244.00 266.65 L 307.29 255.49 A 83.56 83.56 0 0 1 297.36 311.78 L 241.71 279.65 A 19.30 19.30 0 0 0 244.00 266.65 Z" fill="#f43f5e" class="slice" style="animation-delay:0.44s"/>
+<path d="M 241.71 279.65 L 284.08 304.11 A 68.22 68.22 0 0 1 248.33 334.11 L 231.60 288.13 A 19.30 19.30 0 0 0 241.71 279.65 Z" fill="#3b82f6" class="slice" style="animation-delay:0.52s"/>
+<path d="M 231.60 288.13 L 248.33 334.11 A 68.22 68.22 0 0 1 201.67 334.11 L 218.40 288.13 A 19.30 19.30 0 0 0 231.60 288.13 Z" fill="#10b981" class="slice" style="animation-delay:0.60s"/>
+<path d="M 218.40 288.13 L 201.67 334.11 A 68.22 68.22 0 0 1 165.92 304.11 L 208.29 279.65 A 19.30 19.30 0 0 0 218.40 288.13 Z" fill="#f59e0b" class="slice" style="animation-delay:0.68s"/>
+<path d="M 208.29 279.65 L 183.22 294.12 A 48.24 48.24 0 0 1 177.49 261.62 L 206.00 266.65 A 19.30 19.30 0 0 0 208.29 279.65 Z" fill="#ec4899" class="slice" style="animation-delay:0.76s"/>
+<path d="M 206.00 266.65 L 157.81 258.15 A 68.22 68.22 0 0 1 181.15 217.74 L 212.60 255.22 A 19.30 19.30 0 0 0 206.00 266.65 Z" fill="#6366f1" class="slice" style="animation-delay:0.84s"/>
+<path d="M 212.60 255.22 L 155.66 187.37 A 107.87 107.87 0 0 1 225.00 162.13 L 225.00 250.70 A 19.30 19.30 0 0 0 212.60 255.22 Z" fill="#94a3b8" class="slice" style="animation-delay:0.92s"/>
+<circle class="center-ring" cx="225" cy="270" r="16.30" stroke-width="1.5" style="animation-delay:.8s"/>
+<text class="center-count" x="225" y="269" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" style="animation-delay:.82s">34</text>
+<text class="center-label" x="225" y="282" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing="1" style="animation-delay:.86s">REPOS</text>
+<g class="legend-row" style="animation-delay:0.42s">
+<rect x="465" y="169" width="11" height="11" rx="3" fill="#a855f7"/>
+<text class="language" x="485" y="179" font-family="Arial, sans-serif" font-size="14" font-weight="600">Python</text>
+<text class="repo-count" x="675" y="179" text-anchor="end" font-family="Arial, sans-serif" font-size="11">11 repos</text>
+<text class="language" x="785" y="179" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">32.4%</text>
+<rect class="bar-track" x="485" y="187" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="187" width="97.06" height="4" rx="2" fill="#a855f7" style="animation-delay:0.60s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.50s">
+<rect x="465" y="207" width="11" height="11" rx="3" fill="#06b6d4"/>
+<text class="language" x="485" y="217" font-family="Arial, sans-serif" font-size="14" font-weight="600">JavaScript</text>
+<text class="repo-count" x="675" y="217" text-anchor="end" font-family="Arial, sans-serif" font-size="11">6 repos</text>
+<text class="language" x="785" y="217" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">17.6%</text>
+<rect class="bar-track" x="485" y="225" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="225" width="52.94" height="4" rx="2" fill="#06b6d4" style="animation-delay:0.68s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.58s">
+<rect x="465" y="245" width="11" height="11" rx="3" fill="#f43f5e"/>
+<text class="language" x="485" y="255" font-family="Arial, sans-serif" font-size="14" font-weight="600">Blade</text>
+<text class="repo-count" x="675" y="255" text-anchor="end" font-family="Arial, sans-serif" font-size="11">3 repos</text>
+<text class="language" x="785" y="255" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">8.8%</text>
+<rect class="bar-track" x="485" y="263" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="263" width="26.47" height="4" rx="2" fill="#f43f5e" style="animation-delay:0.76s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.66s">
+<rect x="465" y="283" width="11" height="11" rx="3" fill="#3b82f6"/>
+<text class="language" x="485" y="293" font-family="Arial, sans-serif" font-size="14" font-weight="600">HTML</text>
+<text class="repo-count" x="675" y="293" text-anchor="end" font-family="Arial, sans-serif" font-size="11">2 repos</text>
+<text class="language" x="785" y="293" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">5.9%</text>
+<rect class="bar-track" x="485" y="301" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="301" width="17.65" height="4" rx="2" fill="#3b82f6" style="animation-delay:0.84s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.74s">
+<rect x="465" y="321" width="11" height="11" rx="3" fill="#10b981"/>
+<text class="language" x="485" y="331" font-family="Arial, sans-serif" font-size="14" font-weight="600">C++</text>
+<text class="repo-count" x="675" y="331" text-anchor="end" font-family="Arial, sans-serif" font-size="11">2 repos</text>
+<text class="language" x="785" y="331" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">5.9%</text>
+<rect class="bar-track" x="485" y="339" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="339" width="17.65" height="4" rx="2" fill="#10b981" style="animation-delay:0.92s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.82s">
+<rect x="465" y="359" width="11" height="11" rx="3" fill="#f59e0b"/>
+<text class="language" x="485" y="369" font-family="Arial, sans-serif" font-size="14" font-weight="600">CSS</text>
+<text class="repo-count" x="675" y="369" text-anchor="end" font-family="Arial, sans-serif" font-size="11">2 repos</text>
+<text class="language" x="785" y="369" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">5.9%</text>
+<rect class="bar-track" x="485" y="377" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="377" width="17.65" height="4" rx="2" fill="#f59e0b" style="animation-delay:1.00s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.90s">
+<rect x="465" y="397" width="11" height="11" rx="3" fill="#ec4899"/>
+<text class="language" x="485" y="407" font-family="Arial, sans-serif" font-size="14" font-weight="600">PHP</text>
+<text class="repo-count" x="675" y="407" text-anchor="end" font-family="Arial, sans-serif" font-size="11">1 repo</text>
+<text class="language" x="785" y="407" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">2.9%</text>
+<rect class="bar-track" x="485" y="415" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="415" width="8.82" height="4" rx="2" fill="#ec4899" style="animation-delay:1.08s"/>
+</g>
+<g class="legend-row" style="animation-delay:0.98s">
+<rect x="465" y="435" width="11" height="11" rx="3" fill="#6366f1"/>
+<text class="language" x="485" y="445" font-family="Arial, sans-serif" font-size="14" font-weight="600">Other</text>
+<text class="repo-count" x="675" y="445" text-anchor="end" font-family="Arial, sans-serif" font-size="11">2 repos</text>
+<text class="language" x="785" y="445" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">5.9%</text>
+<rect class="bar-track" x="485" y="453" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="453" width="17.65" height="4" rx="2" fill="#6366f1" style="animation-delay:1.16s"/>
+</g>
+<g class="legend-row" style="animation-delay:1.06s">
+<rect x="465" y="473" width="11" height="11" rx="3" fill="#94a3b8"/>
+<text class="language" x="485" y="483" font-family="Arial, sans-serif" font-size="14" font-weight="600">No language</text>
+<text class="repo-count" x="675" y="483" text-anchor="end" font-family="Arial, sans-serif" font-size="11">5 repos</text>
+<text class="language" x="785" y="483" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700">14.7%</text>
+<rect class="bar-track" x="485" y="491" width="300" height="4" rx="2"/>
+<rect class="bar-fill" x="485" y="491" width="44.12" height="4" rx="2" fill="#94a3b8" style="animation-delay:1.24s"/>
+</g>
+</svg>
