@@ -50,15 +50,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/tech-stack.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/tech-stack.svg"
     />
     <img
       alt="Tech stack"
-      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/tech-stack.svg"
     />
   </picture>
 </p>
