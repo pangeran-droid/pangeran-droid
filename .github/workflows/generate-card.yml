@@ -49,11 +49,9 @@ jobs:
 
       - name: Generate animated language stats SVGs
         env:
-          GITHUB_LOGIN: pangeran-droid
+          GITHUB_LOGIN: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OUT_CARD: assets/languages-card.svg
-          OUT_PIE: assets/languages-pie.svg
-        run: python scripts/generate_stats.py
+        run: python scripts/generate_stats.py --output assets/tech-stack.svg
 
       - name: Commit and push if changed
         run: |

@@ -47,9 +47,20 @@
 <h3 align="center">Github Stats</h3>
 
 <p align="center">
-  <img height="195" src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/languages-card.svg" alt="Top Languages Card" />
-  &nbsp;&nbsp;
-  <img height="195" src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/languages-pie.svg" alt="Top Languages Pie Chart" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+    />
+    <img
+      alt="Tech stack"
+      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/main/assets/tech-stack.svg"
+    />
+  </picture>
 </p>
 
 <br>
