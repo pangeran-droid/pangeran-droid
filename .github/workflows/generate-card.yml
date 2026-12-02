@@ -12,8 +12,6 @@ on:
   push:
     branches:
       - main
-    paths-ignore:
-      - 'assets/*.svg'
 
 permissions:
   contents: write
@@ -33,13 +31,13 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install pillow requests numpy
+        run: pip install requests
 
       - name: Generate animated ASCII profile card
         env:
           GITHUB_LOGIN: pangeran-droid
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          OUT_PATH: assets/profile.svg
+          OUT_PATH: assets/profile_card.svg
         run: python scripts/generate_card.py
 
       - name: Generate animated skills SVG

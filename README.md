@@ -1,5 +1,14 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/profile.svg" alt="animated ascii profile card" width="100%" />
+  <picture>
+    <img 
+      alt="animated profile ASCII"
+      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/avatar.gif" height="300"
+    />
+    <img
+      alt="animated profile card"
+      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/profile_card.svg" height="300"
+    />
+  </picture>
 </p>
 
 <br>
@@ -36,8 +45,12 @@
 <h3 align="center">Tech Stack & Tools</h3>
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/skills.svg" alt="My Skills" />
-  </a>
+  <picture>
+    <img
+      alt="My Skills"
+      src="https://raw.githubusercontent.com/pangeran-droid/pangeran-droid/refs/heads/main/assets/skills.svg"
+    />
+  </picture>
 </p>
 
 <br>

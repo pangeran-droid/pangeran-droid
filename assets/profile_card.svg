@@ -1,0 +1,48 @@
+<svg width="640" height="444" viewBox="0 0 640 444" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t">
+<title id="t">Pangeran - GitHub card</title>
+<defs><clipPath id="c"><rect width="640" height="444" rx="18"/></clipPath><style>text{font-family:'JetBrains Mono','DejaVu Sans Mono',Menlo,Consolas,monospace;font-size:20px}.sans{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:600}.ic{stroke:#8a959b;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none}.dot{fill:#8a959b}.gn{fill:#657786}.text{fill:#E8ECEE}.brace{fill:#9AA5AB}.key{fill:#82AAFF}.string{fill:#A6E3A1}.number{fill:#CBA6F7}@keyframes row-in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:translateX(0)}}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.code-row{animation:row-in .45s ease-out both}.cursor{animation:blink 1s steps(1) infinite}@media (prefers-reduced-motion: reduce){.code-row,.cursor{animation:none;opacity:1;transform:none}}</style></defs>
+<g clip-path="url(#c)">
+<rect width="640" height="444" fill="#000000"/>
+<rect width="640" height="56" fill="#161d21"/>
+<circle cx="28" cy="28.0" r="8.5" fill="#ff5f57"/>
+<circle cx="54" cy="28.0" r="8.5" fill="#febc2e"/>
+<circle cx="80" cy="28.0" r="8.5" fill="#28c840"/>
+<text class="sans" x="320.0" y="35.0" text-anchor="middle" style="font-size:20px;fill:#E8ECEE">profile_card.json</text>
+<g class="ic"><path d="M590 22.0 H606 M590 28.0 H606 M590 34.0 H606"/></g>
+<path d="M0 96 H640" stroke="#2a3338" fill="none"/>
+<g class="ic"><path d="M38 76.0 H26 M32 70.0 L26 76.0 L32 82.0"/><rect x="72" y="68.0" width="14" height="16" rx="2.5"/><path d="M75.5 73.0 H82.5 M75.5 78.0 H82.5"/><path d="M136 76.0 H124 M130 70.0 L124 76.0 L130 82.0"/><path d="M160 76.0 H172 M166 70.0 L172 76.0 L166 82.0"/><path d="M198 69.0 V83.0"/><rect x="554" y="70.0" width="12" height="12" rx="2.5"/><circle cx="588" cy="76.0" r="1.4"/><circle cx="596" cy="76.0" r="1.4"/><circle cx="604" cy="76.0" r="1.4"/></g>
+<text class="sans" x="48" y="127" style="font-size:20px;fill:#E8ECEE">profile_card.json</text>
+<g class="code-row" style="animation-delay:0.00s">
+<text class="gn" x="44" y="174" text-anchor="end">1</text>
+<text x="64" y="174" xml:space="preserve" textLength="12.0" lengthAdjust="spacing"><tspan class="brace">{</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.08s">
+<text class="gn" x="44" y="208" text-anchor="end">2</text>
+<text x="64" y="208" xml:space="preserve" textLength="252.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="key">"name"</tspan><tspan class="brace">: </tspan><tspan class="string">"Pangeran"</tspan><tspan class="brace">,</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.16s">
+<text class="gn" x="44" y="242" text-anchor="end">3</text>
+<text x="64" y="242" xml:space="preserve" textLength="516.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="key">"title"</tspan><tspan class="brace">: </tspan><tspan class="string">"I am a Junior Web Developer and</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.24s">
+<text x="64" y="276" xml:space="preserve" textLength="372.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="string">a cybersecurity enthusiast."</tspan><tspan class="brace">,</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.32s">
+<text class="gn" x="44" y="310" text-anchor="end">4</text>
+<text x="64" y="310" xml:space="preserve" textLength="528.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="key">"github"</tspan><tspan class="brace">: </tspan><tspan class="string">"https://github.com/pangeran-dro</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.40s">
+<text x="64" y="344" xml:space="preserve" textLength="72.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="string">id"</tspan><tspan class="brace">,</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.48s">
+<text class="gn" x="44" y="378" text-anchor="end">5</text>
+<text x="64" y="378" xml:space="preserve" textLength="480.0" lengthAdjust="spacing"><tspan class="text">  </tspan><tspan class="key">"contact"</tspan><tspan class="brace">: </tspan><tspan class="string">"https://t.me/pangeran1337"</tspan></text>
+</g>
+<g class="code-row" style="animation-delay:0.56s">
+<text class="gn" x="44" y="412" text-anchor="end">6</text>
+<text x="64" y="412" xml:space="preserve" textLength="12.0" lengthAdjust="spacing"><tspan class="brace">}</tspan></text>
+<rect class="cursor" x="76.0" y="394" width="2" height="22" fill="#82AAFF"/>
+</g>
+</g>
+<rect x="0.75" y="0.75" width="638.5" height="442.5" rx="17.5" fill="none" stroke="#2a3338" stroke-width="1.5"/>
+</svg>
